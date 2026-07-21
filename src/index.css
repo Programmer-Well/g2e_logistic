@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Barlow+Condensed:wght@700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --background: #f5f4f0;
+  --foreground: #111110;
+  --card: #ffffff;
+  --card-foreground: #111110;
+  --primary: #cc1e1e;
+  --primary-foreground: #ffffff;
+  --secondary: #1a2880;
+  --secondary-foreground: #f5f4f0;
+  --muted: #e9e8e3;
+  --muted-foreground: #6b6b68;
+  --accent: #cc1e1e;
+  --accent-foreground: #ffffff;
+  --border: #d4d3ce;
+  --ring: #e8500a;
+  --radius: 0px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
